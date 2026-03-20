@@ -1,0 +1,33 @@
+# Frontend
+node_modules/
+/.cache
+/dist
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+
+# Backend
+target/
+.classpath
+.project
+.settings/
+.vscode/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# General
+.DS_Store
+.env
+.env.local
+*.swp
+*.swo
+*~
+.vscode/
